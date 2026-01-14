@@ -1,0 +1,20 @@
+.banner{
+    height: 150px;
+    width: 100%;
+    background-color:#1eff29 ;
+    color:black;
+    place-items: center;
+    display:grid;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+span{
+    text-decoration:underline;
+    text-decoration-style: dotted;
+}
+p{
+    text-align: center;
+}
+body{
+    border:1px solid black;
+}

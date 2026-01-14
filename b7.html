@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bt7</title>
+    <link rel="stylesheet" href="b7.css">
+</head>
+
+<body>
+    <div class="box">
+        <h1 class="caption">Biểu mẫu feedback phòng khám nha khoa</h1>
+        <form action="">
+            <label for="name" class="label">Họ và tên</label><br>
+            <input type="text" id="name" name="name" placeholder="Nhập họ tên"><br><br>
+            <label for="email" class="label">Email</label><br>
+            <input type="email" id="email" name="mail" placeholder="example@gmail.com"><br><br>
+            <label for="service" class="label">Dịch vụ đã sử dụng</label><br>
+            <select name="service" id="service">
+                <option value="Khám răng tổng quát">Khám răng tổng quát</option>
+                <option value="Niềng răng">Niềng răng</option>
+                <option value="Lấy cao răng">Lấy cao răng</option>
+                <option value="Hàn răng">Hàn răng</option>
+            </select><br><br>
+            <label for="like" class="label">Mức độ hài lòng</label><br>
+            <select id="like" name="like">
+                <option value="Rất hài lòng" selected>Rất hài lòng</option>
+                <option value="Hài lòng">Hài lòng</option>
+                <option value="Không hài lòng">Không hài lòng</option>
+            </select><br><br>
+            <label for="comment" class="label">Nội dung phản hồi</label><br>
+            <textarea name="comment" id="comment" placeholder="Hãy cho chúng tôi biết cảm nhận của bạn. . ."></textarea>
+            <button type="submit" value="Gửi feedback">Gửi feedback</button>
+        </form>
+    </div>
+
+</body>
+
+</html>

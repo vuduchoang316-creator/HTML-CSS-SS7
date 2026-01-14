@@ -1,0 +1,62 @@
+.service{
+    border: 1px solid #ccc;
+    width:500px;
+    border-radius: 20px;
+    margin:50px;
+}
+.service h1{
+    text-transform: uppercase;
+    text-align: center;
+    background-color: #3BFFEF;
+    border-top-left-radius: 20px;
+    border-top-right-radius:20px;
+    border-color: #ccc;
+    font-family: 'Baloo ',cursive;
+    padding:20px;
+    position:relative;
+}
+.service p{
+    font-family: 'Baloo ',cursive;
+    padding:30px;
+    color:#6b6969;
+    font-size: 25px;
+}
+span{
+    color:#1BD623;
+    font-weight: 700;
+}
+button{
+    font-size: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding:20px 100px;
+    margin: 50px;
+    border-radius: 40px;
+    border:1px solid #00D9FF;
+    background-color: #00D9FF;
+}
+*{
+    margin:0;
+    padding:0;
+}
+p::after{
+    content: "";
+  display: block;
+  width: 450px;              /* 👈 độ dài đường kẻ (GIỐNG ẢNH) */
+  height: 2px;
+  background: #e0e0e0;
+  margin-top: 8px; 
+}
+h1::after{
+    content:"Hot";
+    font-size: 16px;
+    padding:10px 15px;
+    border:1px solid red;
+    border-radius: 20px;
+    position:absolute;
+    background-color: red;
+    color:white;
+    right:0;
+    top:0;
+
+}

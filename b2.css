@@ -1,0 +1,18 @@
+.service-card{
+    width: 300px;
+    border: 2px solid #1eff29;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    padding: 10px;
+    margin: 50px;
+}
+.p{
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
